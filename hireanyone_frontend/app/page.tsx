@@ -1,103 +1,160 @@
 import Image from "next/image";
+import Navbar from '../app/components/navbar'
+import Link from "next/link";
+import jobs from "../public/jobs.json"
+import First from "@/public/young-african-american-business-man-sitting-his-office-desk-typing-computer-looking-117767107.jpg"
+import Second from "@/public/View-of-cabin-office-scaled.webp"
+
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+  
+  interface brief {
+    id : number,
+    class : string,
+    title : string,
+    description : string
+  }
+  const brief = [
+    { id : 1,
+       class : "bx bx-building text-3xl",
+      title : "Talent Agency",
+      description : "Connecting top talent with leading companies worldwide."
+    },
+    { id : 2,
+      class : "bx bx-user-id-card text-3xl",
+      title : "Portal Job",
+      description : "Explore thousands of opportunities across various industries and locations."
+
+    },
+    { id: 3,
+      class : "bx bx-people-diversity text-3xl",
+      title : "Career Coaching",
+      description : "Get expert guidance to enhance your skills and career prospect"
+    },
+    
+  ]
+
+  let work = jobs.slice(0,3); 
+
+  return (
+    <main className="z-1 ">
+      <Navbar />
+      <section className="mt-20 py-5 px-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-center">
+
+            <div className="flex flex-col gap-3">
+              <h3 className="uppercase  text-blue-500 font-bold ">Let's start your career's here </h3>
+
+
+              <h1 className="text-3xl font-bold ">Lookin for a career change? Browse our job listing now!</h1>
+              <p> Your next career opportunity is just a click away! Our job website connects talented professionals with top companies 
+                and startups across various industries. Browse our extensive job listings, and apply to your dream job today!
+                Whether you are looking for a career change or just starting out, we are here to help you find the perfect fit.
+              </p>
+              <button className="bg-blue-400 text-white py-2 px-1.5 outline-none mt-5 w-35 rounded-lg">
+                <Link href={"/Job"}>Browse Jobs</Link>
+                
+              </button>
+            </div>
+            <Image 
+            src={Second}
+            alt="office"
+            width={600}
+            height={500}
+            priority />
+
+            
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+
+        
+        <div className="grid grid-cols-1 md:grid-col-3 lg:grid-cols-3 gap-5 mt-4 p-4">
+
+           {brief.map((item) => (
+            <div className="px-4 py-4 shadow-2xl flex flex-col bg-blue-100/30 justify-center items-center gap-5 rounded-lg hover:bg-blue-400 hover:text-white transition-transform transform duration-300 cursor-pointer " key={item.id} >
+                <i className={item.class}></i>
+                <p>{item.title}</p>
+                <p className="flex justify-center items-center">{item.description}</p>
+
+
+            </div>
+            
+            
+          ))} 
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 px-3 py-4 gap-4 mt-9">
+           <Image 
+            src={First}
+            alt="office"
+            width={600}
+            height={200}
+            priority />
+          <div className="flex flex-col gap-4">
+            <p className="text-2xl font-semibold text-blue-500 uppercase">our service</p>
+            <h2 className="text-3xl font-bold">Bridge for industrial and corperate develeopment</h2>
+            <p>Our Job website connects talented professionals with top companies and startups across various industries. 
+              We offer a comprehensive platform for job seekers to browse thousands of job listings, build their professional profile, and asses career resources. 
+              Employers can post job openings, search for quailifed candidates and streamline their hiring processes.
+              Our platform is designed to make job searching and hiring efficient, effective and successful.
+            </p>
+
+            <button className="bg-blue-400 text-white py-2 px-1.5 outline-none mt-5 w-35 rounded-lg">
+                <Link href={"/Job"}>Discover More</Link>
+                
+            </button>
+          </div>
+        </div>
+
+        <div className="mt-10">
+          <p className="flex justify-center items-center font-semibold text-blue-500 uppercase text-3xl">our latest job listing</p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 p-4">
+              {work.map((item) => (
+                <div className="px-5 py-4 rounded-lg bg-blue-100/40 flex flex-col gap-5 shadow-sm " key={item.id}>
+                  <div className="flex gap-2 items-center">
+                    <i className="bxr bx-location text-2xl text-gray-400/80"></i>
+                    <p className="text-gray-400 text-sm">{item.location}</p>
+                  </div>
+                  
+                  
+                  <p className="text-xl font-semibold">{item.company}</p>
+                  <hr className="text-blue-500/40"/>
+                  <p className="mt-3">{item.description}</p>
+                  <div className="flex justify-between items-center">
+                    <div className="">
+                      <div className=" flex gap-2 items-center ">
+                        <i className="bxr bx-clock-5 text-gray-400/40 font-bold text-2xl"></i>
+                        <p>{item.employmentType}</p>
+                      </div>
+                      <div className="flex gap-2 items-center">
+                        <i className="bxr bx-dollar-circle text-gray-400/40 font-bold text-2xl"></i>
+                        <p>{item.salary}</p>
+                      </div>
+                    </div>
+                    
+            <button className="bg-blue-400 text-white py-2 px-1.5 outline-none mt-5 w-25 rounded-lg">
+                <Link href={`/Job/${item.id}`}>Read More</Link>
+                
+              </button>
+                  </div>
+                </div>
+
+
+              ))}
+          </div>
+          <div className="flex justify-end p-5">
+              <button className="bg-blue-400 text-white py-2 px-1.5 outline-none mt-5 w-35 rounded-lg flex justify-center">
+                <Link href={"/Job"}>Browse All Jobs</Link>  
+              </button>
+          </div>
+             
+
+        </div>
+
+
+   </section>
+     
+    </main>
   );
 }

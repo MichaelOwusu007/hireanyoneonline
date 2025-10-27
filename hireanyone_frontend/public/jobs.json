@@ -1,0 +1,992 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer (React + TypeScript)",
+    "company": "TechNova Solutions",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$2650 - $3700/month",
+    "experienceLevel": "Senior",
+    "email": "careers@technovasolutions.com",
+    "phone": "+233 50 1013",
+    "description": "Join our team at TechNova Solutions as a Frontend Developer (React + TypeScript). You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer (Node.js + Express)",
+    "company": "CloudEdge Technologies",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$2800 - $3900/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@cloudedgetechnologies.com",
+    "phone": "+233 50 1026",
+    "description": "Join our team at CloudEdge Technologies as a Backend Engineer (Node.js + Express). You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "company": "PixelCraft Studio",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$2950 - $4100/month",
+    "experienceLevel": "Senior",
+    "email": "careers@pixelcraftstudio.com",
+    "phone": "+233 50 1039",
+    "description": "Join our team at PixelCraft Studio as a UI/UX Designer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Mobile Developer (Flutter)",
+    "company": "AppSync Labs",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$3100 - $4300/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@appsynclabs.com",
+    "phone": "+233 50 1052",
+    "description": "Join our team at AppSync Labs as a Mobile Developer (Flutter). You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Analyst",
+    "company": "Insight Analytics",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$3250 - $4500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@insightanalytics.com",
+    "phone": "+233 50 1065",
+    "description": "Join our team at Insight Analytics as a Data Analyst. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "SysFlow Ltd",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$3400 - $4700/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@sysflowltd.com",
+    "phone": "+233 50 1078",
+    "description": "Join our team at SysFlow Ltd as a DevOps Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Full Stack Developer",
+    "company": "NextGen Apps",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$3550 - $4900/month",
+    "experienceLevel": "Senior",
+    "email": "careers@nextgenapps.com",
+    "phone": "+233 50 1091",
+    "description": "Join our team at NextGen Apps as a Full Stack Developer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Digital Marketer",
+    "company": "BrandEdge Media",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$3700 - $5100/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@brandedgemedia.com",
+    "phone": "+233 50 1104",
+    "description": "Join our team at BrandEdge Media as a Digital Marketer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Project Manager",
+    "company": "BuildSmart Inc.",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$3850 - $5300/month",
+    "experienceLevel": "Senior",
+    "email": "careers@buildsmartinc.com",
+    "phone": "+233 50 1117",
+    "description": "Join our team at BuildSmart Inc. as a Project Manager. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "AI Engineer",
+    "company": "DeepVision Labs",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$4000 - $5500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@deepvisionlabs.com",
+    "phone": "+233 50 1130",
+    "description": "Join our team at DeepVision Labs as a AI Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Software Tester",
+    "company": "CodeSphere Systems",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$4150 - $5700/month",
+    "experienceLevel": "Senior",
+    "email": "careers@codespheresystems.com",
+    "phone": "+233 50 1143",
+    "description": "Join our team at CodeSphere Systems as a Software Tester. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Product Manager",
+    "company": "Productify Tech",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "salary": "$4300 - $5900/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@productifytech.com",
+    "phone": "+233 50 1156",
+    "description": "Join our team at Productify Tech as a Product Manager. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Graphic Designer",
+    "company": "DesignForge Agency",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$4450 - $6100/month",
+    "experienceLevel": "Senior",
+    "email": "careers@designforgeagency.com",
+    "phone": "+233 50 1169",
+    "description": "Join our team at DesignForge Agency as a Graphic Designer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Cybersecurity Analyst",
+    "company": "CyberCore Security",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$4600 - $6300/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@cybercoresecurity.com",
+    "phone": "+233 50 1182",
+    "description": "Join our team at CyberCore Security as a Cybersecurity Analyst. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Cloud Architect",
+    "company": "SkyNet Cloud Services",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$4750 - $6500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@skynetcloudservices.com",
+    "phone": "+233 50 1195",
+    "description": "Join our team at SkyNet Cloud Services as a Cloud Architect. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Database Administrator",
+    "company": "DataLink Systems",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$4900 - $6700/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@datalinksystems.com",
+    "phone": "+233 50 1208",
+    "description": "Join our team at DataLink Systems as a Database Administrator. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Customer Support Specialist",
+    "company": "HelpMate Support Co.",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$5050 - $6900/month",
+    "experienceLevel": "Senior",
+    "email": "careers@helpmatesupportco.com",
+    "phone": "+233 50 1221",
+    "description": "Join our team at HelpMate Support Co. as a Customer Support Specialist. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Content Writer",
+    "company": "WriteWave Media",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$5200 - $7100/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@writewavemedia.com",
+    "phone": "+233 50 1234",
+    "description": "Join our team at WriteWave Media as a Content Writer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Business Analyst",
+    "company": "BizWise Consulting",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$5350 - $7300/month",
+    "experienceLevel": "Senior",
+    "email": "careers@bizwiseconsulting.com",
+    "phone": "+233 50 1247",
+    "description": "Join our team at BizWise Consulting as a Business Analyst. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "IT Support Technician",
+    "company": "TechAssist Hub",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$5500 - $7500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@techassisthub.com",
+    "phone": "+233 50 1260",
+    "description": "Join our team at TechAssist Hub as a IT Support Technician. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Game Developer",
+    "company": "GameBox Interactive",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$5650 - $7700/month",
+    "experienceLevel": "Senior",
+    "email": "careers@gameboxinteractive.com",
+    "phone": "+233 50 1273",
+    "description": "Join our team at GameBox Interactive as a Game Developer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "HR Manager",
+    "company": "TalentBridge HR",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$5800 - $7900/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@talentbridgehr.com",
+    "phone": "+233 50 1286",
+    "description": "Join our team at TalentBridge HR as a HR Manager. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "SEO Specialist",
+    "company": "SearchBoost Agency",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$5950 - $8100/month",
+    "experienceLevel": "Senior",
+    "email": "careers@searchboostagency.com",
+    "phone": "+233 50 1299",
+    "description": "Join our team at SearchBoost Agency as a SEO Specialist. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Systems Engineer",
+    "company": "SystemOne Engineers",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "salary": "$6100 - $8300/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@systemoneengineers.com",
+    "phone": "+233 50 1312",
+    "description": "Join our team at SystemOne Engineers as a Systems Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Network Administrator",
+    "company": "NetMatrix Networks",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$6250 - $8500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@netmatrixnetworks.com",
+    "phone": "+233 50 1325",
+    "description": "Join our team at NetMatrix Networks as a Network Administrator. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Data Scientist",
+    "company": "DataMinds AI",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$6400 - $8700/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@datamindsai.com",
+    "phone": "+233 50 1338",
+    "description": "Join our team at DataMinds AI as a Data Scientist. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "QA Automation Engineer",
+    "company": "AutoTest Solutions",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$6550 - $8900/month",
+    "experienceLevel": "Senior",
+    "email": "careers@autotestsolutions.com",
+    "phone": "+233 50 1351",
+    "description": "Join our team at AutoTest Solutions as a QA Automation Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Mobile App Tester",
+    "company": "MobileX Labs",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$6700 - $9100/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@mobilexlabs.com",
+    "phone": "+233 50 1364",
+    "description": "Join our team at MobileX Labs as a Mobile App Tester. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Machine Learning Engineer",
+    "company": "NeuralEdge AI",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$6850 - $9300/month",
+    "experienceLevel": "Senior",
+    "email": "careers@neuraledgeai.com",
+    "phone": "+233 50 1377",
+    "description": "Join our team at NeuralEdge AI as a Machine Learning Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "React Native Developer",
+    "company": "Reactify Technologies",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$7000 - $9500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@reactifytechnologies.com",
+    "phone": "+233 50 1390",
+    "description": "Join our team at Reactify Technologies as a React Native Developer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Backend Developer (Django)",
+    "company": "DjangoWorks Ltd",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$7150 - $9700/month",
+    "experienceLevel": "Senior",
+    "email": "careers@djangoworksltd.com",
+    "phone": "+233 50 1403",
+    "description": "Join our team at DjangoWorks Ltd as a Backend Developer (Django). You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Software Engineer (C#)",
+    "company": "CSharp Software Co.",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$7300 - $9900/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@csharpsoftwareco.com",
+    "phone": "+233 50 1416",
+    "description": "Join our team at CSharp Software Co. as a Software Engineer (C#). You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Technical Writer",
+    "company": "Docsify Technical Writing",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$7450 - $10100/month",
+    "experienceLevel": "Senior",
+    "email": "careers@docsifytechnicalwriting.com",
+    "phone": "+233 50 1429",
+    "description": "Join our team at Docsify Technical Writing as a Technical Writer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "UI Designer",
+    "company": "NovaDesign Studio",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$7600 - $10300/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@novadesignstudio.com",
+    "phone": "+233 50 1442",
+    "description": "Join our team at NovaDesign Studio as a UI Designer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Site Reliability Engineer",
+    "company": "UptimeOps Engineering",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$7750 - $10500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@uptimeopsengineering.com",
+    "phone": "+233 50 1455",
+    "description": "Join our team at UptimeOps Engineering as a Site Reliability Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "DevRel Engineer",
+    "company": "DevConnect Solutions",
+    "location": "Remote",
+    "employmentType": "Contract",
+    "salary": "$7900 - $10700/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@devconnectsolutions.com",
+    "phone": "+233 50 1468",
+    "description": "Join our team at DevConnect Solutions as a DevRel Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Blockchain Developer",
+    "company": "ChainLink Blockchain",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$8050 - $10900/month",
+    "experienceLevel": "Senior",
+    "email": "careers@chainlinkblockchain.com",
+    "phone": "+233 50 1481",
+    "description": "Join our team at ChainLink Blockchain as a Blockchain Developer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "AR/VR Developer",
+    "company": "VisionXR Labs",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$8200 - $11100/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@visionxrlabs.com",
+    "phone": "+233 50 1494",
+    "description": "Join our team at VisionXR Labs as a AR/VR Developer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Embedded Systems Engineer",
+    "company": "EmbeddedIQ Systems",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$8350 - $11300/month",
+    "experienceLevel": "Senior",
+    "email": "careers@embeddediqsystems.com",
+    "phone": "+233 50 1507",
+    "description": "Join our team at EmbeddedIQ Systems as a Embedded Systems Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Electrical Engineer",
+    "company": "VoltTech Engineering",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$8500 - $11500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@volttechengineering.com",
+    "phone": "+233 50 1520",
+    "description": "Join our team at VoltTech Engineering as a Electrical Engineer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Marketing Coordinator",
+    "company": "MarketWise Media",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$8650 - $11700/month",
+    "experienceLevel": "Senior",
+    "email": "careers@marketwisemedia.com",
+    "phone": "+233 50 1533",
+    "description": "Join our team at MarketWise Media as a Marketing Coordinator. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Sales Executive",
+    "company": "PeakSales International",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$8800 - $11900/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@peaksalesinternational.com",
+    "phone": "+233 50 1546",
+    "description": "Join our team at PeakSales International as a Sales Executive. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Office Administrator",
+    "company": "OfficePro Admin Services",
+    "location": "Accra, Ghana",
+    "employmentType": "Full-time",
+    "salary": "$8950 - $12100/month",
+    "experienceLevel": "Senior",
+    "email": "careers@officeproadminservices.com",
+    "phone": "+233 50 1559",
+    "description": "Join our team at OfficePro Admin Services as a Office Administrator. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Frontend Intern",
+    "company": "CodeNest Internship Hub",
+    "location": "Accra, Ghana",
+    "employmentType": "Contract",
+    "salary": "$9100 - $12300/month",
+    "experienceLevel": "Mid-Level",
+    "email": "careers@codenestinternshiphub.com",
+    "phone": "+233 50 1572",
+    "description": "Join our team at CodeNest Internship Hub as a Frontend Intern. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Product Designer",
+    "company": "Creo Design Works",
+    "location": "Remote",
+    "employmentType": "Full-time",
+    "salary": "$9250 - $12500/month",
+    "experienceLevel": "Entry-Level",
+    "email": "careers@creodesignworks.com",
+    "phone": "+233 50 1585",
+    "description": "Join our team at Creo Design Works as a Product Designer. You will be part of a dynamic group working on innovative solutions to global challenges.",
+    "requirements": [
+      "Strong problem-solving skills",
+      "Ability to work collaboratively in teams",
+      "Experience with modern development tools"
+    ],
+    "perks": [
+      "Health insurance",
+      "Remote flexibility",
+      "Paid leave"
+    ]
+  }
+]
